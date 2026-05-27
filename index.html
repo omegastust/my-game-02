@@ -1,6 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+
+
+  <!-- 禁止手勢縮放 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0,
+        maximum-scale=1.0, user-scalable=no">
+
+  <!-- 加到主畫面後：隱藏網址列、全螢幕啟動 -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+
+  <!-- iOS 狀態列樣式（黑色全螢幕） -->
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-fullscreen">
+
+  <!-- App 圖示（512×512 px 的 PNG） -->
+  <link rel="apple-touch-icon" href="icon.jpg">
+  <link rel="icon" href="icon.jpg">
+
+  <style>
+    /* 消除多餘空白與滾動 */
+    body { margin: 0; overflow: hidden; background: #000; }
+  </style>
+
+
+
+
     <script src="p5.js"></script>
     <script src="p5.sound.min.js"></script>
     
